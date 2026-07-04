@@ -136,7 +136,7 @@ export function getStatusMessage(status: GameStatus, score: number, level: numbe
   if (status === "idle") return "按开始键或空格键，进入霓虹赛道。";
   if (status === "paused") return "节奏已冻结，继续即可回到赛道。";
   if (status === "gameover") return `本局得分 ${score}，到达 ${level} 级。立即重开再冲一局。`;
-  if (score === 0) return "保持节奏，先拿下第一颗能量果实。";
+  if (score === 0) return "保持节奏，先拿下第一颗鸡蛋补给。";
   return `你正在第 ${level} 级，蛇身已经开始提速。`;
 }
 

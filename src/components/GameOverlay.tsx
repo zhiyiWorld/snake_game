@@ -27,7 +27,7 @@ export function GameOverlay({
       ? {
           eyebrow: "Neon Arcade",
           title: "准备启动",
-          description: "吃掉能量果实，避开边界与自身。空格可开始或暂停，方向键和 WASD 都能控制。",
+          description: "吃掉鸡蛋补给，避开边界与自身。空格可开始或暂停，方向键和 WASD 都能控制。",
           action: { label: "开始游戏", onClick: onStart },
         }
       : status === "paused"

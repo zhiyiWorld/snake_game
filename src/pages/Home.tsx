@@ -29,6 +29,7 @@ export default function Home() {
   const status = useSnakeStore((state) => state.status);
   const snake = useSnakeStore((state) => state.snake);
   const food = useSnakeStore((state) => state.food);
+  const direction = useSnakeStore((state) => state.direction);
   const score = useSnakeStore((state) => state.score);
   const highScore = useSnakeStore((state) => state.highScore);
   const level = useSnakeStore((state) => state.level);
@@ -72,7 +73,7 @@ export default function Home() {
                 霓虹贪吃蛇
               </h1>
               <p className="max-w-2xl text-sm leading-7 text-white/68 sm:text-base">
-                经典玩法配上高对比街机舞台。你需要吃掉能量果实，不断提速，直到自己的节奏彻底失控。
+                经典玩法配上高对比街机舞台。你需要吃掉鸡蛋补给，不断提速，直到自己的节奏彻底失控。
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
@@ -109,7 +110,7 @@ export default function Home() {
               onTouchMove={handleTouchMove}
               onTouchStart={handleTouchStart}
             >
-              <SnakeCanvas snake={snake} food={food} score={score} status={status} />
+              <SnakeCanvas snake={snake} food={food} score={score} status={status} direction={direction} />
               <GameOverlay
                 status={status}
                 score={score}
@@ -193,7 +194,7 @@ export default function Home() {
 
             <Panel title="规则与键位" eyebrow="Guide">
               <div className="space-y-4 text-sm leading-7 text-white/72">
-                <p>吃到果实就会加分并增长长度，每累计 5 分自动提升一级，移动节奏也会进一步压缩。</p>
+                <p>吃到鸡蛋就会加分并增长长度，每累计 5 分自动提升一级，移动节奏也会进一步压缩。</p>
                 <p>如果头部撞到边界或自己的身体，本局立即结束。最高分会保存在浏览器本地。</p>
               </div>
 
@@ -227,7 +228,7 @@ export default function Home() {
                   <p className="text-sm uppercase tracking-[0.22em] text-cyan-100">视觉方向</p>
                 </div>
                 <p className="mt-3 text-sm leading-7 text-white/68">
-                  这一版走的是深夜街机厅风格：冷蓝网格、荧光蛇身、扫描线和玻璃面板一起把经典玩法拉回展示级作品的质感。
+                  这一版走的是深夜街机厅风格：冷蓝网格、带表情的蛇头、分节蛇身和发光鸡蛋，让经典玩法更有舞台感。
                 </p>
               </div>
             </Panel>
